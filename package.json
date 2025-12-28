@@ -1,0 +1,16 @@
+{
+  "name": "codex-lmnr",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run index.ts",
+    "clean": "bun -e \"import {rm} from 'node:fs/promises'; await rm('log', {recursive:true, force:true})\""
+  },
+  "dependencies": {
+    "@lmnr-ai/lmnr": "^0.7.12",
+    "@opentelemetry/api": "^1.9.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.5"
+  }
+}
